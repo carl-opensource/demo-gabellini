@@ -203,7 +203,7 @@ function loop(now){
   cam.position.set(X+(wide?-6:0),15,44);cam.lookAt(X+(wide?10:0),0,2);
   sun.position.set(X-30,40,50);sun.target.position.set(X,0,10);
   const w=cv.clientWidth,h=cv.clientHeight;
-  tags.forEach(g=>{v.copy(g.p).project(cam);const vis=v.z<1&&v.x>-1.05&&v.x<1.05;g.el.style.opacity=vis?1:0;g.el.style.left=((v.x+1)/2*w)+"px";g.el.style.top=((1-v.y)/2*h)+"px";});
+  tags.forEach(g=>{v.copy(g.p).project(cam);const vis=v.z<1&&v.x>(wide?-.02:-.9)&&v.x<.92&&v.y<.82;g.el.style.opacity=vis?1:0;g.el.style.left=((v.x+1)/2*w)+"px";g.el.style.top=((1-v.y)/2*h)+"px";});
   R.render(S,cam);requestAnimationFrame(loop);
 }
 requestAnimationFrame(loop);
