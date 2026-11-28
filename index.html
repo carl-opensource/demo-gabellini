@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Augusto Gabellini · Pesaro, dal 1932 (demo)</title>
+<meta name="description" content="Demo di restyling non ufficiale per Augusto Gabellini S.r.l., realizzata da CarlHost.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#efe6d6;--paper:#f8f4ec;--navy:#13324a;--sea:#1d5878;--ochre:#d99a2b;--ink:#1a2430;--mute:#5f6b75;--line:#ddd3c2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.demo{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--navy);color:#e9eef2;font-size:12px;text-align:center;padding:6px 12px}
+.demo b{font-weight:700}.demo a{color:#f3c56b}
+nav{position:fixed;top:30px;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:12px clamp(16px,4vw,44px)}
+.logo{font:500 21px/1 "Bodoni Moda",serif;letter-spacing:.02em;text-decoration:none;background:rgba(248,244,236,.86);backdrop-filter:blur(10px);padding:10px 16px;border-radius:999px}
+.nl{display:flex;gap:2px;background:rgba(248,244,236,.86);backdrop-filter:blur(10px);padding:4px;border-radius:999px}
+.nl a{text-decoration:none;font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:999px}
+.nl a:hover{background:rgba(19,50,74,.08)}
+.nl a.wa{background:var(--navy);color:#fff}
+@media(max-width:720px){.nl a:not(.wa){display:none}}
+.hero{position:relative;height:100vh;min-height:640px;overflow:hidden;background:linear-gradient(180deg,#9fc3d8 0%,#d8e3e4 46%,#f1e6d2 100%)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(248,244,236,.92) 0%,rgba(248,244,236,.6) 30%,rgba(248,244,236,0) 54%)}
+.hc{position:absolute;left:clamp(16px,5vw,72px);top:50%;transform:translateY(-42%);max-width:540px;z-index:2}
+.hc h1{font:400 clamp(50px,6.8vw,100px)/.96 "Bodoni Moda",serif;letter-spacing:-.015em;color:var(--navy)}
+.hc p{margin-top:20px;font-size:17px;max-width:42ch;color:#33404b}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;border:0;cursor:pointer}
+.btn svg{width:18px;height:18px}
+.btn.n{background:var(--navy);color:#fff}
+.btn.o{border:1.5px solid var(--navy);color:var(--navy)}
+.btn:focus-visible,.chips button:focus-visible,.nl a:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+.labs{position:absolute;inset:0;pointer-events:none;z-index:1}
+.lab{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;text-align:center;transition:opacity .4s}
+.lab b{display:block;font:500 17px/1 "Bodoni Moda",serif;color:var(--navy);background:rgba(248,244,236,.9);padding:6px 11px;border-radius:999px}
+.lab span{display:block;font-size:11.5px;font-weight:700;color:var(--navy);margin-top:4px;text-shadow:0 0 6px #f8f4ec}
+@media(max-width:900px){.hero::after{background:linear-gradient(0deg,rgba(248,244,236,.95) 0%,rgba(248,244,236,.7) 40%,rgba(248,244,236,0) 70%)}.hc{top:auto;bottom:40px;transform:none}}
+.sec{max-width:1160px;margin:0 auto;padding:clamp(72px,11vw,128px) clamp(16px,4vw,40px)}
+h2{font:400 clamp(38px,5vw,64px)/1 "Bodoni Moda",serif;letter-spacing:-.01em;color:var(--navy);max-width:17ch}
+.lead{margin-top:18px;max-width:60ch;color:var(--mute);font-size:17px}
+.tl{margin-top:52px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.tl article{padding:26px 26px 0 0}
+.tl article+article{padding-left:26px;border-left:1px solid var(--line)}
+.tl time{font:400 52px/1 "Bodoni Moda",serif;color:var(--ochre)}
+.tl p{margin-top:12px;font-size:15.5px}
+@media(max-width:820px){.tl{grid-template-columns:1fr}.tl article+article{border-left:0;padding-left:0;border-top:1px solid var(--line)}}
+.mk{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.mk span{font:500 22px/1 "Bodoni Moda",serif;padding:14px 20px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.coast{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sd{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.sd h3{font:500 23px/1.1 "Bodoni Moda",serif;color:var(--navy)}
+.sd .ad{display:block;margin-top:8px;font-size:14px;color:var(--mute)}
+.sd em{display:inline-block;margin-top:12px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--navy);background:var(--sand);border-radius:999px;padding:3px 10px}
+@media(max-width:980px){.coast{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.coast{grid-template-columns:1fr}}
+.dark{background:var(--navy);color:#eaf0f4}
+.dark h2{color:#fff}
+.dark .lead{color:#b8c6d1}
+.dark .sec{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media(max-width:900px){.dark .sec{grid-template-columns:1fr}}
+.box{background:#1a3e5a;border:1px solid #2b5373;border-radius:22px;padding:24px}
+.l{font-size:13px;font-weight:700;color:#a9bccb;margin:4px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+.chips button{font:600 13.5px Figtree,sans-serif;color:#e3ebf1;background:transparent;border:1px solid #3a6283;border-radius:999px;padding:8px 14px;cursor:pointer}
+.chips button.on{background:#fff;color:var(--navy);border-color:#fff}
+.bub{background:#dcf8c6;color:#14201a;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:15px;margin:6px 0 10px}
+.route{font-size:12.5px;color:#a9bccb;margin-bottom:16px}
+.btn.w{background:#fff;color:var(--navy)}
+footer{font-size:13.5px;color:var(--mute)}
+footer .in{max-width:1160px;margin:0 auto;padding:34px clamp(16px,4vw,40px);display:flex;gap:40px;justify-content:space-between;flex-wrap:wrap}
+footer b{color:var(--ink)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo"><b>Demo di restyling</b> non ufficiale per Augusto Gabellini S.r.l., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Storia, sedi e contatti dal sito attuale.</div>
+<nav><a class="logo" href="#">Augusto Gabellini</a><div class="nl"><a href="#storia">Storia</a><a href="#sedi">Sedi</a><a href="tel:+390721279325">0721 279325</a><a class="wa" href="#whatsapp">WhatsApp</a></div></nav>
+<main>
+<section class="hero" aria-label="La costa delle sedi Gabellini">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="labs" id="labs" aria-hidden="true"></div>
+  <div class="hc">
+    <h1 class="rv">Lungo la costa, dal 1932.</h1>
+    <p class="rv">Volkswagen, Audi, Skoda, Porsche e Changan tra Pesaro, Fano, Gabicce Mare, Cattolica, Cesena e Osimo.</p>
+    <div class="cta rv"><a class="btn n" href="#whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Scrivici su WhatsApp</a><a class="btn o" href="#sedi">Le sedi</a></div>
+  </div>
+</section>
+
+<section class="sec" id="storia">
+  <h2 class="rv">Da una bottega di Cattolica a sei marchi.</h2>
+  <div class="tl">
+    <article class="rv"><time>1932</time><p>Il Comune di Cattolica rilascia ad Augusto Gabellini la prima licenza per riparare e vendere cicli, motocicli e autoveicoli.</p></article>
+    <article class="rv"><time>1963</time><p>Su un'area di 10.000 m² alla periferia di Pesaro inizia la costruzione di una sede progettata dalla fabbrica Volkswagen.</p></article>
+    <article class="rv"><time>1964</time><p>A giugno parte l'attività: vendita, officina meccanica e carrozzeria, con ampliamenti negli anni secondo gli standard di ogni marchio.</p></article>
+  </div>
+  <div class="mk rv"><span>Volkswagen</span><span>Audi</span><span>Skoda</span><span>Volkswagen Veicoli Commerciali</span><span>Porsche</span><span>Changan</span></div>
+</section>
+
+<section class="sec" id="sedi" style="padding-top:0">
+  <h2 class="rv">Le sedi, da Cesena a Osimo.</h2>
+  <div class="coast">
+    <article class="sd rv"><h3>Pesaro</h3><span class="ad">Strada Romagna 119</span><em>Volkswagen, Audi, Skoda</em></article>
+    <article class="sd rv"><h3>Centro Porsche Pesaro</h3><span class="ad">Strada Romagna 121/1</span><em>Porsche</em></article>
+    <article class="sd rv"><h3>Fano</h3><span class="ad">Viale Romagna 164</span><em>Vendita</em></article>
+    <article class="sd rv"><h3>Gabicce Mare</h3><span class="ad">Via dell'Artigianato 37</span><em>Centro Usato Gabellini</em></article>
+    <article class="sd rv"><h3>Cattolica</h3><span class="ad">Via del Prete 4</span><em>Changan</em></article>
+    <article class="sd rv"><h3>Cesena</h3><span class="ad">Viale dell'Industria 53</span><em>Audi, Changan, Porsche Approved e Service</em></article>
+    <article class="sd rv"><h3>Osimo Stazione</h3><span class="ad">SS16 Adriatica 32-34</span><em>Centro Assistenza Porsche Ancona</em></article>
+    <article class="sd rv"><h3>Contatti</h3><span class="ad">Centralino <a href="tel:+390721279325">0721 279325</a><br>WhatsApp vendita 370 3653002<br>WhatsApp service 366 7810867</span></article>
+  </div>
+</section>
+
+<section class="dark" id="whatsapp"><div class="sec">
+  <div><h2>Scrivici, ti rispondiamo noi.</h2><p class="lead">Scegli il marchio e la richiesta: il messaggio è già pronto e arriva al WhatsApp giusto, vendita o service.</p></div>
+  <div class="box">
+    <div class="l">Marchio</div><div class="chips" id="cB"><button class="on">Volkswagen</button><button>Audi</button><button>Skoda</button><button>Porsche</button><button>Changan</button><button>Veicoli Commerciali</button></div>
+    <div class="l">Mi serve</div><div class="chips" id="cW"><button class="on" data-r="v">un preventivo</button><button data-r="v">un'auto usata o km 0</button><button data-r="v">il noleggio</button><button data-r="s">l'officina</button><button data-r="s">la carrozzeria</button></div>
+    <div class="bub" id="bub"></div><p class="route" id="route"></p>
+    <a class="btn w" id="go" href="#" target="_blank" rel="noopener">Apri WhatsApp</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="in"><div><b>Augusto Gabellini S.r.l.</b><br>Strada Romagna 119, Pesaro · P.IVA 01111880413</div><div><b>Questa è una demo</b><br>Restyling dimostrativo non ufficiale, realizzato da CarlHost. Non indicizzato.</div></div></footer>
+<script>
+let b="Volkswagen",w="un preventivo",r="v";
+const NUM={v:["393703653002","Gabellini Vendita"],s:["393667810867","Gabellini Service"]};
+function upd(){const t=`Salve, vorrei ${w} per ${b}.`;document.getElementById("bub").textContent=t;document.getElementById("go").href=`https://wa.me/${NUM[r][0]}?text=`+encodeURIComponent(t);document.getElementById("route").textContent="Il messaggio arriva a: "+NUM[r][1]+", WhatsApp Business";}
+document.getElementById("cB").addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;x.parentNode.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));b=x.textContent;upd();});
+document.getElementById("cW").addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;x.parentNode.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));w=x.textContent;r=x.dataset.r;upd();});upd();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+const cv=document.getElementById("gl"),labs=document.getElementById("labs");
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=THREE.ACESFilmicToneMapping;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+const S=new THREE.Scene();S.fog=new THREE.Fog(0xdfe5e2,40,120);
+const cam=new THREE.PerspectiveCamera(38,1,.1,300);
+S.add(new THREE.HemisphereLight(0xdfeaf2,0xd8c6a6,1.1));
+const sun=new THREE.DirectionalLight(0xfff0d8,2.4);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-40,right:40,top:30,bottom:-30,near:1,far:120});S.add(sun);S.add(sun.target);
+const SPAN=260;
+// sand
+const sand=new THREE.Mesh(new THREE.PlaneGeometry(SPAN+200,48,1,1),new THREE.MeshStandardMaterial({color:0xe8d9bd,roughness:1}));
+sand.rotation.x=-Math.PI/2;sand.position.set(SPAN/2,0,24);sand.receiveShadow=true;S.add(sand);
+// sea
+const seaU={uT:{value:0}};
+const sea=new THREE.Mesh(new THREE.PlaneGeometry(SPAN+200,140,220,60),new THREE.ShaderMaterial({uniforms:seaU,transparent:false,fog:false,
+vertexShader:`uniform float uT;varying vec3 vP;varying float vH;void main(){vec3 p=position;vec4 w=modelMatrix*vec4(p,1.);float h=sin(w.x*.35+uT*1.3)*.12+sin(w.z*.5-uT*1.8+w.x*.1)*.1;w.y+=h;vH=h;vP=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`,
+fragmentShader:`uniform float uT;varying vec3 vP;varying float vH;void main(){float d=clamp(-vP.z/60.,0.,1.);vec3 shallow=vec3(.42,.72,.74),deep=vec3(.09,.31,.45),haze=vec3(.86,.9,.89);vec3 c=mix(shallow,deep,smoothstep(0.,.5,d));float foam=smoothstep(-2.4,-.2,vP.z+sin(vP.x*.6+uT*1.5)*.6)*(1.-smoothstep(-.2,.1,vP.z));c=mix(c,vec3(.97),foam*.85);c+=vH*.35;float gl=pow(max(0.,sin(vP.x*1.7+uT*2.)*sin(vP.z*2.3-uT*1.4)),18.)*.6*(1.-d);c+=gl;c=mix(c,haze,smoothstep(.35,1.,d));gl_FragColor=vec4(c,1.);}`}));
+sea.rotation.x=-Math.PI/2;sea.position.set(SPAN/2,-.15,-70);S.add(sea);
+// umbrella canopy with stripes (non-indexed, face colors)
+let cg=new THREE.ConeGeometry(1.35,.5,16,1,true).toNonIndexed();
+const cc=[];const pos=cg.attributes.position;
+for(let f=0;f<pos.count/3;f++){const seg=Math.floor(f/2)%16;const on=seg%2===0;const c=on?[1,1,1]:[.08,.2,.32];for(let k=0;k<3;k++)cc.push(...c);}
+cg.setAttribute("color",new THREE.Float32BufferAttribute(cc,3));cg.computeVertexNormals();
+const canM=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.7,side:THREE.DoubleSide});
+const poleG=new THREE.CylinderGeometry(.04,.04,2.2,6),poleM=new THREE.MeshStandardMaterial({color:0xf4f1ea,roughness:.6});
+const bedG=new THREE.BoxGeometry(.7,.12,1.7),bedM=new THREE.MeshStandardMaterial({color:0xf6f3ec,roughness:.8});
+const ROWS=6,COLS=Math.floor(SPAN/3.2);const n=ROWS*COLS;
+const um=new THREE.InstancedMesh(cg,canM,n),pl=new THREE.InstancedMesh(poleG,poleM,n),bd=new THREE.InstancedMesh(bedG,bedM,n*2);
+um.castShadow=true;pl.castShadow=true;bd.castShadow=true;bd.receiveShadow=true;
+const o=new THREE.Object3D(),col=new THREE.Color();let i=0,j=0;
+const PAL=[0xffffff,0xffffff,0xf2b24a,0x9ad0d8,0xffffff,0xe58f6a];
+for(let c=0;c<COLS;c++){const block=Math.floor(c/12);const gap=(c%12)===11;if(gap)continue;
+  for(let r=0;r<ROWS;r++){const x=c*3.2+(r%2)*.0,z=6+r*3.4;
+    o.position.set(x,2.2,z);o.rotation.set(0,0,0);o.scale.setScalar(1);o.updateMatrix();um.setMatrixAt(i,o.matrix);
+    col.set(PAL[(block*3+r)%PAL.length]);um.setColorAt(i,col);
+    o.position.set(x,1.1,z);o.updateMatrix();pl.setMatrixAt(i,o.matrix);
+    for(const s of[-1,1]){o.position.set(x+s*.55,.3,z+.4);o.rotation.set(0,0,0);o.updateMatrix();bd.setMatrixAt(j++,o.matrix);}
+    i++;}}
+um.count=i;pl.count=i;bd.count=j;S.add(um,pl,bd);
+// promenade + pines behind the beach
+const prom=new THREE.Mesh(new THREE.BoxGeometry(SPAN+200,.25,3),new THREE.MeshStandardMaterial({color:0xcfc3ad,roughness:.9}));prom.position.set(SPAN/2,.12,28);prom.receiveShadow=true;S.add(prom);
+const pineG=new THREE.SphereGeometry(1.6,10,6,0,Math.PI*2,0,Math.PI/2),pineM=new THREE.MeshStandardMaterial({color:0x4f6b4a,roughness:.9,flatShading:true});
+const trunkG=new THREE.CylinderGeometry(.12,.16,3.2,6),trunkM=new THREE.MeshStandardMaterial({color:0x6b5440});
+const PN=Math.floor(SPAN/5);const pines=new THREE.InstancedMesh(pineG,pineM,PN),trunks=new THREE.InstancedMesh(trunkG,trunkM,PN);pines.castShadow=true;
+for(let k=0;k<PN;k++){const x=k*5+Math.random()*2,z=31+Math.random()*3;o.rotation.set(0,Math.random()*3,0);o.scale.set(1.2+Math.random()*.5,.7+Math.random()*.3,1.2+Math.random()*.5);o.position.set(x,3.1,z);o.updateMatrix();pines.setMatrixAt(k,o.matrix);o.scale.setScalar(1);o.rotation.set(0,0,0);o.position.set(x,1.6,z);o.updateMatrix();trunks.setMatrixAt(k,o.matrix);}
+S.add(pines,trunks);
+// sede totems (north to south along x)
+const SEDI=[["Cesena","Audi, Changan, Porsche",8],["Cattolica","Changan",48],["Gabicce Mare","Centro Usato",78],["Pesaro","VW, Audi, Skoda, Porsche",128],["Fano","Vendita",182],["Osimo","Assistenza Porsche",236]];
+const totM=new THREE.MeshStandardMaterial({color:0x13324a,roughness:.4,metalness:.3}),capM=new THREE.MeshStandardMaterial({color:0xd99a2b,emissive:0xd99a2b,emissiveIntensity:.6});
+const tags=SEDI.map(([n,s,x])=>{const t=new THREE.Mesh(new THREE.BoxGeometry(.5,5,.5),totM);t.position.set(x,2.5,24);t.castShadow=true;S.add(t);const c=new THREE.Mesh(new THREE.BoxGeometry(.8,.8,.8),capM);c.position.set(x,5.4,24);S.add(c);
+  const el=document.createElement("div");el.className="lab";el.innerHTML=`<b>${n}</b><span>${s}</span>`;labs.appendChild(el);return{el,p:new THREE.Vector3(x,6.2,24)};});
+const red=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let wide=true;
+function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;wide=w>900;cam.updateProjectionMatrix();}
+addEventListener("resize",size);size();
+const v=new THREE.Vector3();const T0=performance.now();
+function loop(now){
+  const t=(now-T0)/1000;seaU.uT.value=t;
+  const X=red?120:((t*3.2+60)%(SPAN-30));
+  cam.position.set(X+(wide?-6:0),15,44);cam.lookAt(X+(wide?10:0),0,2);
+  sun.position.set(X-30,40,50);sun.target.position.set(X,0,10);
+  const w=cv.clientWidth,h=cv.clientHeight;
+  tags.forEach(g=>{v.copy(g.p).project(cam);const vis=v.z<1&&v.x>-1.05&&v.x<1.05;g.el.style.opacity=vis?1:0;g.el.style.left=((v.x+1)/2*w)+"px";g.el.style.top=((1-v.y)/2*h)+"px";});
+  R.render(S,cam);requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
