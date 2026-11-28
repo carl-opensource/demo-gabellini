@@ -157,7 +157,7 @@ sand.rotation.x=-Math.PI/2;sand.position.set(SPAN/2,0,24);sand.receiveShadow=tru
 const seaU={uT:{value:0}};
 const sea=new THREE.Mesh(new THREE.PlaneGeometry(SPAN+200,140,220,60),new THREE.ShaderMaterial({uniforms:seaU,transparent:false,fog:false,
 vertexShader:`uniform float uT;varying vec3 vP;varying float vH;void main(){vec3 p=position;vec4 w=modelMatrix*vec4(p,1.);float h=sin(w.x*.35+uT*1.3)*.12+sin(w.z*.5-uT*1.8+w.x*.1)*.1;w.y+=h;vH=h;vP=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`,
-fragmentShader:`uniform float uT;varying vec3 vP;varying float vH;void main(){float d=clamp(-vP.z/60.,0.,1.);vec3 shallow=vec3(.42,.72,.74),deep=vec3(.09,.31,.45),haze=vec3(.86,.9,.89);vec3 c=mix(shallow,deep,smoothstep(0.,.5,d));float foam=smoothstep(-2.4,-.2,vP.z+sin(vP.x*.6+uT*1.5)*.6)*(1.-smoothstep(-.2,.1,vP.z));c=mix(c,vec3(.97),foam*.85);c+=vH*.35;float gl=pow(max(0.,sin(vP.x*1.7+uT*2.)*sin(vP.z*2.3-uT*1.4)),18.)*.6*(1.-d);c+=gl;c=mix(c,haze,smoothstep(.35,1.,d));gl_FragColor=vec4(c,1.);}`}));
+fragmentShader:`uniform float uT;varying vec3 vP;varying float vH;void main(){float d=clamp(-vP.z/60.,0.,1.);vec3 shallow=vec3(.42,.72,.74),deep=vec3(.09,.31,.45),haze=vec3(.86,.9,.89);vec3 c=mix(shallow,deep,smoothstep(0.,.5,d));float foam=smoothstep(-2.4,-.2,vP.z+sin(vP.x*.6+uT*1.5)*.6)*(1.-smoothstep(-.2,.1,vP.z));c=mix(c,vec3(.97),foam*.85);c+=vH*.35;float gl=pow(max(0.,sin(vP.x*.9+vP.z*.37+uT*1.1)*sin(vP.z*1.3-vP.x*.23-uT*.9)*sin(vP.x*.31-uT*.5)),6.)*.35*(1.-d);c+=gl;c=mix(c,haze,smoothstep(.35,1.,d));gl_FragColor=vec4(c,1.);}`}));
 sea.rotation.x=-Math.PI/2;sea.position.set(SPAN/2,-.15,-70);S.add(sea);
 // umbrella canopy with stripes (non-indexed, face colors)
 let cg=new THREE.ConeGeometry(1.35,.5,16,1,true).toNonIndexed();
@@ -185,13 +185,13 @@ const prom=new THREE.Mesh(new THREE.BoxGeometry(SPAN+200,.25,3),new THREE.MeshSt
 const pineG=new THREE.SphereGeometry(1.6,10,6,0,Math.PI*2,0,Math.PI/2),pineM=new THREE.MeshStandardMaterial({color:0x4f6b4a,roughness:.9,flatShading:true});
 const trunkG=new THREE.CylinderGeometry(.12,.16,3.2,6),trunkM=new THREE.MeshStandardMaterial({color:0x6b5440});
 const PN=Math.floor(SPAN/5);const pines=new THREE.InstancedMesh(pineG,pineM,PN),trunks=new THREE.InstancedMesh(trunkG,trunkM,PN);pines.castShadow=true;
-for(let k=0;k<PN;k++){const x=k*5+Math.random()*2,z=31+Math.random()*3;o.rotation.set(0,Math.random()*3,0);o.scale.set(1.2+Math.random()*.5,.7+Math.random()*.3,1.2+Math.random()*.5);o.position.set(x,3.1,z);o.updateMatrix();pines.setMatrixAt(k,o.matrix);o.scale.setScalar(1);o.rotation.set(0,0,0);o.position.set(x,1.6,z);o.updateMatrix();trunks.setMatrixAt(k,o.matrix);}
+for(let k=0;k<PN;k++){const x=k*5+Math.random()*2,z=31+Math.random()*3;o.rotation.set(0,Math.random()*3,0);o.scale.set(.7+Math.random()*.3,.45+Math.random()*.2,.7+Math.random()*.3);o.position.set(x,3.1,z);o.updateMatrix();pines.setMatrixAt(k,o.matrix);o.scale.setScalar(1);o.rotation.set(0,0,0);o.position.set(x,1.6,z);o.updateMatrix();trunks.setMatrixAt(k,o.matrix);}
 S.add(pines,trunks);
 // sede totems (north to south along x)
 const SEDI=[["Cesena","Audi, Changan, Porsche",8],["Cattolica","Changan",48],["Gabicce Mare","Centro Usato",78],["Pesaro","VW, Audi, Skoda, Porsche",128],["Fano","Vendita",182],["Osimo","Assistenza Porsche",236]];
 const totM=new THREE.MeshStandardMaterial({color:0x13324a,roughness:.4,metalness:.3}),capM=new THREE.MeshStandardMaterial({color:0xd99a2b,emissive:0xd99a2b,emissiveIntensity:.6});
-const tags=SEDI.map(([n,s,x])=>{const t=new THREE.Mesh(new THREE.BoxGeometry(.5,5,.5),totM);t.position.set(x,2.5,24);t.castShadow=true;S.add(t);const c=new THREE.Mesh(new THREE.BoxGeometry(.8,.8,.8),capM);c.position.set(x,5.4,24);S.add(c);
-  const el=document.createElement("div");el.className="lab";el.innerHTML=`<b>${n}</b><span>${s}</span>`;labs.appendChild(el);return{el,p:new THREE.Vector3(x,6.2,24)};});
+const tags=SEDI.map(([n,s,x])=>{const t=new THREE.Mesh(new THREE.BoxGeometry(.5,5,.5),totM);t.position.set(x,2.5,2.5);t.castShadow=true;S.add(t);const c=new THREE.Mesh(new THREE.BoxGeometry(.8,.8,.8),capM);c.position.set(x,5.4,2.5);S.add(c);
+  const el=document.createElement("div");el.className="lab";el.innerHTML=`<b>${n}</b><span>${s}</span>`;labs.appendChild(el);return{el,p:new THREE.Vector3(x,6.4,2.5)};});
 const red=matchMedia("(prefers-reduced-motion: reduce)").matches;
 let wide=true;
 function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;wide=w>900;cam.updateProjectionMatrix();}
