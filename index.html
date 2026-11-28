@@ -78,6 +78,35 @@ footer b{color:var(--ink)}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.gb{padding-bottom:0}
+.gbh{max-width:640px;margin-bottom:34px}.gbh h2{font-family:"Bodoni Moda",serif;font-size:clamp(36px,4.6vw,66px);line-height:1.02;font-weight:500}
+.gbg{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.gbt{position:relative;border-radius:18px;overflow:hidden;min-height:300px;color:#fff;isolation:isolate;display:flex;align-items:flex-end}
+.gbt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.8,.1,1)}
+.gbt:hover img{transform:scale(1.05)}
+.gbt::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(10,24,36,.82),rgba(10,24,36,0) 60%)}
+.gbt div{padding:22px}.gbt small{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.gbt b{display:block;font-family:"Bodoni Moda",serif;font-size:clamp(24px,2.4vw,34px);font-weight:500;line-height:1.1;margin-top:4px}
+.gbt span{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.t1{grid-column:span 8;min-height:460px}.t2{grid-column:span 4;min-height:460px}.t3,.t4{grid-column:span 4}.t5{grid-column:span 4}
+@media (max-width:900px){.t1,.t2,.t3,.t4,.t5{grid-column:span 12;min-height:300px}}
+/* premium dropdown */
+.dd{position:relative;margin-bottom:12px}
+.ddb{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:12px 44px 12px 16px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;text-align:left;position:relative;cursor:pointer;font:inherit;transition:border-color .2s,box-shadow .2s}
+.ddb:hover{border-color:rgba(255,255,255,.35)}
+.ddb[aria-expanded=true]{border-color:#d99a2b;box-shadow:0 0 0 4px rgba(217,154,43,.15)}
+.ddb small{font-size:12px;opacity:.7;font-weight:600}
+.ddb b{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ddb svg{position:absolute;right:16px;top:50%;width:14px;height:14px;margin-top:-7px;transition:transform .3s}
+.ddb[aria-expanded=true] svg{transform:rotate(180deg)}
+.ddl{position:absolute;z-index:30;top:calc(100% + 6px);left:0;right:0;max-height:300px;overflow:auto;list-style:none;background:#fff;color:#1a2430;border-radius:14px;padding:6px;margin:0;box-shadow:0 24px 60px -20px rgba(0,0,0,.5);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top;pointer-events:none;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.1,1)}
+.dd.open .ddl{opacity:1;transform:none;pointer-events:auto}
+.ddl li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:9px;cursor:pointer;font-weight:600;font-size:15px}
+.ddl li:hover,.ddl li.act{background:#f3efe6}
+.ddl li em{font-style:normal;font-size:12px;color:#5f6b75;margin-left:auto}
+.ddl li svg{flex:none;width:16px;height:16px;opacity:0;margin-left:auto;color:#d99a2b}
+.ddl li em+svg{margin-left:8px}
+.ddl li[aria-selected=true] svg{opacity:1}
 </style>
 </head>
 <body>
@@ -94,6 +123,16 @@ footer b{color:var(--ink)}
   </div>
 </section>
 
+<section class="sec gb" id="marchi">
+  <div class="gbh rv"><h2>Cinque marchi, tutta la costa.</h2><p class="lead">Volkswagen, Audi, Škoda, Porsche e Changan, con i veicoli commerciali Volkswagen e il Centro Usato Gabellini Garage.</p></div>
+  <div class="gbg">
+   <a class="gbt t1 rv" target="_blank" rel="noopener" href="https://www.gabellini.it/promozioni/tutte/audi"><img src="img/q3sea.jpg" alt="Audi Q3 Sportback sulla costa" loading="lazy"><div><small>Audi</small><b>Nuova Q3 Sportback</b><span>Pesaro e Cesena</span></div></a>
+   <a class="gbt t2 rv" target="_blank" rel="noopener" href="https://www.gabellini.it/promozioni/tutte/porsche"><img src="img/porsche.jpg" alt="Porsche Cayenne e Macan" loading="lazy"><div><small>Porsche</small><b>Centro Porsche Pesaro</b><span>Strada Romagna 121/1, e Approved a Cesena</span></div></a>
+   <a class="gbt t3 rv" target="_blank" rel="noopener" href="https://www.gabellini.it/promozioni/tutte/volkswagen"><img src="img/troc.jpg" alt="Nuovo Volkswagen T-Roc" loading="lazy"><div><small>Volkswagen</small><b>Nuovo T-Roc</b><span>Pesaro e Fano</span></div></a>
+   <a class="gbt t4 rv" target="_blank" rel="noopener" href="https://www.gabellini.it/"><img src="img/changan.jpg" alt="Showroom Changan Gabellini" loading="lazy"><div><small>Changan</small><b>Il nuovo marchio</b><span>Cattolica, Pesaro e Cesena</span></div></a>
+   <a class="gbt t5 rv" target="_blank" rel="noopener" href="https://www.gabellini.it/promozioni/tutte/volkswagen-vic"><img src="img/vwcv.jpg" alt="Volkswagen Veicoli Commerciali" loading="lazy"><div><small>Volkswagen Veicoli Commerciali</small><b>ID. Buzz, Caddy, Transporter</b><span>Per lavoro e tempo libero</span></div></a>
+  </div>
+</section>
 <section class="sec" id="storia">
   <h2 class="rv">Da una bottega di Cattolica a sei marchi.</h2>
   <div class="tl">
@@ -121,8 +160,7 @@ footer b{color:var(--ink)}
 <section class="dark" id="whatsapp"><div class="sec">
   <div><h2>Scrivici, ti rispondiamo noi.</h2><p class="lead">Scegli il marchio e la richiesta: il messaggio è già pronto e arriva al WhatsApp giusto, vendita o service.</p></div>
   <div class="box">
-    <div class="l">Marchio</div><div class="chips" id="cB"><button class="on">Volkswagen</button><button>Audi</button><button>Skoda</button><button>Porsche</button><button>Changan</button><button>Veicoli Commerciali</button></div>
-    <div class="l">Mi serve</div><div class="chips" id="cW"><button class="on" data-r="v">un preventivo</button><button data-r="v">un'auto usata o km 0</button><button data-r="v">il noleggio</button><button data-r="s">l'officina</button><button data-r="s">la carrozzeria</button></div>
+    <div class="dd" id="cB" data-label="Marchio"></div><div class="dd" id="cW" data-label="Mi serve"></div><div class="dd" id="cS" data-label="Sede"></div>
     <div class="bub" id="bub"></div><p class="route" id="route"></p>
     <a class="btn w" id="go" href="#" target="_blank" rel="noopener">Apri WhatsApp</a>
   </div>
@@ -130,11 +168,24 @@ footer b{color:var(--ink)}
 </main>
 <footer><div class="in"><div><b>Augusto Gabellini S.r.l.</b><br>Strada Romagna 119, Pesaro · P.IVA 01111880413</div><div><b>Questa è una demo</b><br>Restyling dimostrativo non ufficiale, realizzato da CarlHost. Non indicizzato.</div></div></footer>
 <script>
-let b="Volkswagen",w="un preventivo",r="v";
 const NUM={v:["393703653002","Gabellini Vendita"],s:["393667810867","Gabellini Service"]};
-function upd(){const t=`Salve, vorrei ${w} per ${b}.`;document.getElementById("bub").textContent=t;document.getElementById("go").href=`https://wa.me/${NUM[r][0]}?text=`+encodeURIComponent(t);document.getElementById("route").textContent="Il messaggio arriva a: "+NUM[r][1]+", WhatsApp Business";}
-document.getElementById("cB").addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;x.parentNode.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));b=x.textContent;upd();});
-document.getElementById("cW").addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;x.parentNode.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));w=x.textContent;r=x.dataset.r;upd();});upd();
+const chk='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>',chev='<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>';
+function DD(el,opts,val,onch,sub){const id=el.id+"L";
+ el.innerHTML=`<button type="button" class="ddb" aria-haspopup="listbox" aria-expanded="false" aria-controls="${id}"><small>${el.dataset.label}</small><b></b>${chev}</button><ul class="ddl" role="listbox" id="${id}">${opts.map((o,i)=>`<li role="option" aria-selected="false"><span>${o}</span>${sub&&sub[i]?`<em>${sub[i]}</em>`:""}${chk}</li>`).join("")}</ul>`;
+ const b=el.querySelector(".ddb"),li=[...el.querySelectorAll("li")];let cur=Math.max(0,opts.indexOf(val)),act=cur;
+ const set=(i,f)=>{cur=i;li.forEach((x,k)=>x.setAttribute("aria-selected",k===i));b.querySelector("b").textContent=opts[i];if(f)onch(opts[i],i)};
+ const hi=i=>{act=(i+li.length)%li.length;li.forEach((x,k)=>x.classList.toggle("act",k===act));li[act].scrollIntoView({block:"nearest"})};
+ const open=o=>{document.querySelectorAll(".dd.open").forEach(d=>{if(d!==el){d.classList.remove("open");d.querySelector(".ddb").setAttribute("aria-expanded","false")}});el.classList.toggle("open",o);b.setAttribute("aria-expanded",o);if(o)hi(cur)};
+ b.onclick=()=>open(!el.classList.contains("open"));
+ b.onkeydown=e=>{const o=el.classList.contains("open");if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();if(!o)open(true);else hi(act+(e.key==="ArrowDown"?1:-1))}else if((e.key==="Enter"||e.key===" ")&&o){e.preventDefault();set(act,true);open(false)}else if(e.key==="Escape")open(false)};
+ li.forEach((x,k)=>{x.onclick=()=>{set(k,true);open(false);b.focus()};x.onmousemove=()=>hi(k)});set(cur,false);}
+document.addEventListener("click",e=>{if(!e.target.closest(".dd"))document.querySelectorAll(".dd.open").forEach(d=>{d.classList.remove("open");d.querySelector(".ddb").setAttribute("aria-expanded","false")})});
+const NEEDS=[["un preventivo","v"],["un'auto usata o km 0","v"],["il noleggio","v"],["prenotare l'officina","s"],["la carrozzeria","s"]];
+const C={b:"Volkswagen",w:0,s:"Pesaro"};
+function upd(){const n=NEEDS[C.w],r=n[1];const t=`Buongiorno, vorrei ${n[0]} per ${C.b}, presso la sede Gabellini di ${C.s}.`;document.getElementById("bub").textContent=t;document.getElementById("go").href=`https://wa.me/${NUM[r][0]}?text=`+encodeURIComponent(t);document.getElementById("route").textContent="Il messaggio arriva a: "+NUM[r][1]+", WhatsApp Business";}
+DD(document.getElementById("cB"),["Volkswagen","Audi","Škoda","Porsche","Changan","Veicoli Commerciali"],C.b,v=>{C.b=v;upd()});
+DD(document.getElementById("cW"),NEEDS.map(n=>n[0]),NEEDS[0][0],(v,i)=>{C.w=i;upd()},NEEDS.map(n=>n[1]==="s"?"Service":"Vendita"));
+DD(document.getElementById("cS"),["Pesaro","Centro Porsche Pesaro","Fano","Gabicce Mare","Cattolica","Cesena","Osimo"],C.s,v=>{C.s=v;upd()});upd();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 </script>
